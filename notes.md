@@ -14,3 +14,6 @@ other() starts at 1 because each call of makeCounter() creates a separate privat
 ## Hoisting
 Error: Cannot access 'isPass' before initialization.
 percent function can be used before writing it because JavaScript moves it to the top but isPass is an arrow function stored in a const so we cannot use it before its created.
+
+## this
+The read function should be short method because it can use this to get the objects own value but arrow function cannot.
