@@ -45,3 +45,17 @@ Anchor help us to check that we write the complete course code correctly without
 1. The hostile record did not appear because it was not correct.
 2. We checked the data when loading and used textContent to show text safely.
 3. Client side checking is not enough because users can skip it we should also check data on the server.
+
+## Bug log (Task 7)
+| # | Symptom (what I saw) | Cause | Fix |
+|---|----------------------|-------|-----|
+| 1 | Double was not giving the answer | i forgot to use return | Added return |
+| 2 | Numbers were not in right order | javaScript was sorting them like text | added a compare function |
+| 3 | 50 was not passing the test | I used > instead of >= | Changed > to >= |
+| 4 | Total was not correct | The loop was running one extra time | Changed <= to < |
+| 5 | Average was not working for an empty array | I did not handle an empty array | added a check for an empty array |
+| 6 | It was keeping the wrong item | I used = instead of !== | Changed it to !== |
+| 7 | Names were not showing | I used forEach instead of map | Used map instead |
+| 8 | original marks were also changing | i did not make a new copy | Made a new copy using spread |
+| 9 | page showed an error for bad JSON | i did not handle the error | Added try...catch |
+| 10 | CIT3315 was also accepted | I did not check the full course code | added ^ and $ in the regex |
