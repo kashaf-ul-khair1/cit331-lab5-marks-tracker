@@ -37,3 +37,6 @@ JSON.stringify() changes an object into text so we can save it. on the other han
 
 ## Sorting
 When we sort the original array the data order also changes so we should use a copy.
+
+## Validation
+Anchor help us to check that we write the complete course code correctly without them extra numbers or letters can also be accepted.
