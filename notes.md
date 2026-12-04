@@ -35,3 +35,5 @@ It showed a SyntaxError because json uses double quotes not single quotes.
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
 JSON.stringify() changes an object into text so we can save it. on the other handJSON.parse() changes the text back into an object.
 
+## Sorting
+When we sort the original array the data order also changes so we should use a copy.
