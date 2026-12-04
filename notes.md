@@ -40,3 +40,8 @@ When we sort the original array the data order also changes so we should use a c
 
 ## Validation
 Anchor help us to check that we write the complete course code correctly without them extra numbers or letters can also be accepted.
+
+## Storage and security
+1. The hostile record did not appear because it was not correct.
+2. We checked the data when loading and used textContent to show text safely.
+3. Client side checking is not enough because users can skip it we should also check data on the server.
