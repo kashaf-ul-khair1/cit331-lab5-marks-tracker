@@ -17,3 +17,21 @@ percent function can be used before writing it because JavaScript moves it to th
 
 ## this
 The read function should be short method because it can use this to get the objects own value but arrow function cannot.
+
+## Objects and JSON (Task 2)
+ 
+1. G2 and G3 look similar. Why did only G3 change the original object?
+g2 we made a new copy so the original did not change on the other hand in g3 both names point to the same object so original also changed.
+
+2. Why is F2 undefined, and how would you fix it?
+F2 is undefined because an arrow function cannot use its own this we can fix it by using a normal function.
+
+3. When is ?? better than || ?
+?? is better when we only want a default value for null or undefined. It keeps values like 0 and false.
+
+4. Which error name did JSON.parse produce for single-quoted text?
+It showed a SyntaxError because json uses double quotes not single quotes.
+
+5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
+JSON.stringify() changes an object into text so we can save it. on the other handJSON.parse() changes the text back into an object.
+
